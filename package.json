@@ -4,11 +4,11 @@
   "author": "Devias",
   "private": true,
   "scripts": {
-    "dev": "next",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "export": "next export",
-    "build-export": "next build && next export",
+    "build-export": "node init && next build && next export",
     "lint": "next lint",
     "lint-fix": "next lint --fix"
   },
